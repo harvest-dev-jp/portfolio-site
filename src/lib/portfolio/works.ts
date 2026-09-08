@@ -28,6 +28,19 @@ export const works: readonly Work[] = [
     technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
   },
   {
+    slug: "harvest-reform",
+    title: "Harvest Reform",
+    category: "WordPress / Corporate Website",
+    kindLabel: "自主制作・架空企業サイト",
+    description:
+      "WordPressオリジナルテーマで制作した、地域密着型リフォーム会社を想定した企業サイト。施工事例と問い合わせ導線を管理画面から更新できる構成です。",
+    image: "/works/harvest-reform/hero.webp",
+    imageAlt: "Harvest Reformの企業サイトHeroイメージ",
+    imageFit: "cover",
+    href: "/works/harvest-reform",
+    technologies: ["WordPress", "PHP", "CSS", "Contact Form 7"],
+  },
+  {
     slug: "relaxation-salon",
     title: "Lumière Relaxation Salon",
     category: "店舗Webサイト",
