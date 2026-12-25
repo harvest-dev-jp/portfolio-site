@@ -50,7 +50,7 @@ export default function About() {
         <div className="flex flex-col items-center text-center">
           <Image
             src="/profile.png"
-            alt="Takeshi Akaguma"
+            alt="TA"
             width={120}
             height={120}
             className="rounded-full border-4 border-harvest-100 shadow-lg"
