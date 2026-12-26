@@ -58,7 +58,7 @@ export default function About() {
           />
 
           <h2 className="text-2xl text-harvest-900">
-            Takeshi Akaguma
+            Harvest
           </h2>
 
           <p className="mt-3 max-w-2xl text-harvest-600">
